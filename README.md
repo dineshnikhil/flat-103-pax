@@ -11,9 +11,18 @@ A first-person, walk-only 3D walkthrough of Flat 103 (with the PAX / FORSAND war
 
 ## Controls
 
-**Phone or tablet (landscape only):** hold the phone sideways. Portrait shows a "Rotate your phone" screen and no controls. In landscape, push the joystick at the bottom left to move: part way to walk slowly, all the way to the edge to run (the ring glows and the label changes to Run). Drag anywhere else on the view to look around. Both thumbs work at once. The round button at the top left is full screen; on Android it also locks the screen to landscape. The round button next to it opens this help.
+**Phone or tablet, either way round:** the walk works upright (portrait) and sideways (landscape). Push the joystick at the bottom left to move: part way to walk slowly, all the way to the edge to run (the ring glows and the label changes to Run). Drag anywhere else on the view to look around. Both thumbs work at once.
 
-**Computer:** move with W A S D, the arrow keys, or the on-screen arrow pad. Drag to look around, Q and E turn, R returns to the hall. The view stays in first person and stops at walls and furniture.
+The four round buttons at the top left:
+
+| Button | What it does |
+|---|---|
+| Rotate (circular arrow) | Switches between upright and sideways view. In full screen on Android it turns the phone's own view instead; otherwise the whole game, HUD included, turns a quarter turn in the page so you can hold the phone either way. Joystick and look drag follow the turn. |
+| Full screen (corner brackets) | Enters full screen; the icon changes to inward arrows and the same button leaves full screen. |
+| ? | Opens the help sheet. |
+| Exit (door arrow) | Leaves full screen, turns the view back upright and shows "Walk ended"; *Walk again* steps back in at the hall. |
+
+**Computer:** move with W A S D, the arrow keys, or the on-screen arrow pad. Drag to look around, Q and E turn, R returns to the hall. The view stays in first person and stops at walls and furniture. The rotate button is hidden on a wide desktop window; full screen, help and exit stay.
 
 ## What was removed
 
@@ -54,4 +63,4 @@ node tools/game.mjs    # optional: desktop, phone landscape and phone portrait c
 - The PAX placement against Bedroom 1's north wall, the roughly 53 cm of open space between its top and the 9 ft 6 in ceiling, and the moved dressing table are a **proposal**, not from the video. Interior shelf spacing, basket heights and hinge positions are close estimates read off product photos.
 - Colours are **lighting-compensated visual estimates**, not measured reflectance.
 - Kitchen dimensions, bathroom fixture positions, the common WC interior and the curtains are approximations.
-- Touch controls and the rotate screen were checked in Chrome phone emulation (390 × 844 portrait, 844 × 390 landscape) and desktop Chrome at 1384 × 960; not yet on a physical phone. iPhone Safari does not support full-screen for a web page in the same way, so there the full-screen button is hidden or may do nothing; the joystick, look drag and rotate screen still work.
+- Touch controls, the sideways view, full screen and exit were checked in Chrome phone emulation (390 × 844 portrait, 844 × 390 landscape) and desktop Chrome at 1384 × 960; not yet on a physical phone. Headless Chrome refuses real full screen, so the full-screen icon and exit path were verified there with a stubbed full-screen API. iPhone Safari does not offer full screen for a web page, so the full-screen button is hidden there; joystick, look, rotate view and exit still work. On Android, orientation lock only works in full screen and depends on the browser.
